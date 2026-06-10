@@ -6,7 +6,7 @@ Currently owning the meeting room booking service — SaaS + on-premise, thousan
 
 ## Stack
 
-**Primary:** Go · PostgreSQL · Redis · Kafka · gRPC · Docker · Kubernetes  
+**Primary:** Go · PostgreSQL · Redis · Tarantool · Kafka · RabbitMQ · gRPC · Docker · Kubernetes  
 **Also:** Python · Django · TypeScript · React
 
 ## Reach me
@@ -16,4 +16,4 @@ Currently owning the meeting room booking service — SaaS + on-premise, thousan
 
 ## Interests
 
-Traveling · Photography · Learning Japanese 🇯🇵
+Traveling 🗻 · Photography 📸 · Design ✨ · Guitar 🎸 · Food 🍜 · Learning Japanese 🇯🇵
